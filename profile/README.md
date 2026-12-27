@@ -1,84 +1,148 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/seatlayer-hero-dark.jpg">
-  <img src="./assets/seatlayer-hero-light.jpg" alt="SeatLayer. We build the seat map engine. Then we sell tickets on it. Seating charts, hosted ticketing and SDKs for web, mobile and your server, on one account. 200,000 seats on one chart, 3D in the checkout, 14 payment gateways, $0.50 a hosted ticket. A 3D view from Lower Bowl D, Row 8B, Seat 12." width="100%">
-</picture>
+<p>
+<a href="https://seatlayer.io/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-phone.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp">
+    <img src="./assets/hero-light.webp" alt="SeatLayer: 3D seating charts and reserved-seat ticketing. One chart: the seat map, the 3D venue and the view from each seat." width="100%">
+  </picture>
+</a>
+</p>
 
-**SeatLayer is reserved-seat ticketing and seating software:** organizers sell with hosted
-checkout, a box office, door check-in and season tickets, and platforms add the same seat maps,
-with 3D seat views, through the SeatLayer SDK and API.
+<p align="center">
+  <a href="https://seatlayer.io/"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://docs.seatlayer.io/"><b>Docs</b></a> &nbsp;·&nbsp;
+  <a href="https://seatlayer.io/developers/"><b>Developers</b></a> &nbsp;·&nbsp;
+  <a href="https://seatlayer.io/demo/"><b>Live&nbsp;demos</b></a> &nbsp;·&nbsp;
+  <a href="https://seatlayer.io/pricing/"><b>Pricing</b></a>
+</p>
 
-[Website](https://seatlayer.io/) · [For developers](https://seatlayer.io/developers/) ·
-[Documentation](https://docs.seatlayer.io/) · [Live demos](https://seatlayer.io/demo/) ·
-[Pricing](https://seatlayer.io/pricing/) · [hello@seatlayer.io](mailto:hello@seatlayer.io)
+**SeatLayer is reserved-seat ticketing and seating software.** Organizers sell with hosted checkout,
+a box office, door check-in and season tickets. Platforms add the same seat maps, with 3D seat views,
+through the SeatLayer SDK and API.
 
-<a href="https://app.seatlayer.io/demo/play/grand-theatre"><img src="./assets/one-chart-every-view.jpg" alt="One chart shown three ways: the 2D seat map, the 3D venue and the view from a seat, all built from the same chart" width="100%"></a>
+<p>
+<a href="https://app.seatlayer.io/demo/play/opera-house">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/three-views-phone.webp">
+    <img src="./assets/three-views.webp" alt="One opera house chart shown three ways: the seat map, the venue in 3D and the view from a seat" width="100%">
+  </picture>
+</a>
+</p>
 
-## For organizers and venues
+<p align="center">
+  Open one live:
+  <a href="https://app.seatlayer.io/demo/play/opera-house">opera house</a> ·
+  <a href="https://app.seatlayer.io/demo/play/football-stadium">football stadium</a> ·
+  <a href="https://app.seatlayer.io/demo/play/arena-end-stage">concert arena</a> ·
+  <a href="https://app.seatlayer.io/demo/play/century-stadium-200k">200,000-seat stadium</a>
+</p>
 
-- **Sell on your own site.** An event page and checkout through your own payment account, with
-  14 payment gateways including Stripe, PayPal, Square and Razorpay. [Sell tickets on your website](https://seatlayer.io/sell-tickets-on-your-website/)
-- **Box office and door check-in.** Sell at the counter on the same live seats, and scan tickets
-  at the door with the SeatLayer app for
-  [iPhone](https://apps.apple.com/us/app/seatlayer/id6816299225) and
-  [Android](https://play.google.com/store/apps/details?id=io.seatlayer.organizer), or any phone browser. [Box office](https://seatlayer.io/box-office/)
-- **Season tickets.** The same seat for every date of a season, with renewals. [Season tickets](https://seatlayer.io/season-tickets/)
-- **3D in the checkout.** Charts open in 3D with the view from each seat, for venues up to 60,000 seats,
-  with no modelling step. [3D seat map](https://seatlayer.io/3d-seat-map/)
-- **Any venue.** Draw it in the designer, start from a template, have an AI agent build and edit it
-  through SeatLayer MCP for you to publish, or click one seat per block on your floor plan. [Venue designer](https://seatlayer.io/venue-designer/)
+## Build with it, or sell with it
 
-## SeatLayer SDK and API
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>In your own product</h3>
+      <p>The seat map, the 3D view and seat holds inside your app, with your own checkout. SDKs for web, iOS, Android, Flutter, React Native and your server.</p>
+      <p><b>100 sold seats free every month</b>, then 10¢ down to 5¢ a seat. No subscription, and credits never expire.</p>
+      <p><a href="https://docs.seatlayer.io/start/quickstart/"><b>SDK quickstart</b></a> · <a href="https://seatlayer.io/developers/">For developers</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>On your own ticket site</h3>
+      <p>We run the checkout, on your domain or inside your website. Buyers pay into your own account through one of 14 payment gateways. Box office and door check-in are included.</p>
+      <p><b>$0.50 a ticket, your first 25 free.</b> No subscription and no code.</p>
+      <p><a href="https://seatlayer.io/sell-tickets-on-your-website/"><b>Sell on your website</b></a> · <a href="https://seatlayer.io/box-office/">Box office</a> · <a href="https://seatlayer.io/season-tickets/">Season tickets</a></p>
+    </td>
+  </tr>
+</table>
 
-The same charts inside your own product: a seat picker for the web, iOS, Android, Flutter and React Native, and
-server SDKs that book the seats.
+## A seat picker in a few lines
+
+```js
+// npm install @seatlayer/js
+import { SeatPicker } from "@seatlayer/js";
+
+const picker = new SeatPicker({
+  container: "#picker",
+  event: "<YOUR_EVENT_KEY>",
+  publicKey: "<YOUR_PUBLIC_KEY>",
+  // The seats are held. Send the hold to your server, which takes the payment and books them.
+  onCheckout: (_hold, _seats, handoff) => startCheckout(handoff.holdId),
+});
+
+await picker.render();
+```
+
+## SDKs
 
 | Platform | Package | Guide |
-| --- | --- | --- |
-| JavaScript / TypeScript | [`@seatlayer/js`](https://www.npmjs.com/package/@seatlayer/js) | [JavaScript seat map SDK](https://docs.seatlayer.io/buyer-sdk/install/) |
-| React, Vue, Angular | [seatlayer-sdk](https://github.com/seatlayer/seatlayer-sdk) | [React](https://docs.seatlayer.io/buyer-sdk/react/) · [Vue](https://docs.seatlayer.io/buyer-sdk/vue/) · [Angular](https://docs.seatlayer.io/buyer-sdk/angular/) |
-| iOS (Swift, SwiftUI) | [seatlayer-ios](https://github.com/seatlayer/seatlayer-ios) | [iOS seat map SDK](https://docs.seatlayer.io/buyer-sdk/ios/) |
-| Android (Kotlin, Compose) | [seatlayer-android](https://github.com/seatlayer/seatlayer-android) | [Android seat map SDK](https://docs.seatlayer.io/buyer-sdk/android/) |
-| Flutter | [seatlayer-flutter](https://github.com/seatlayer/seatlayer-flutter) · [pub.dev](https://pub.dev/packages/seatlayer) | [Flutter seat picker](https://docs.seatlayer.io/buyer-sdk/flutter/) |
-| React Native / Expo | [seatlayer-react-native](https://github.com/seatlayer/seatlayer-react-native) | [React Native seat map](https://docs.seatlayer.io/buyer-sdk/react-native/) |
-| WordPress | [seatlayer-wordpress](https://github.com/seatlayer/seatlayer-wordpress) · [wordpress.org](https://wordpress.org/plugins/seatlayer-seating-charts/) | [WordPress seating chart plugin](https://docs.seatlayer.io/integrations/wordpress/) |
+| :-- | :-- | :-- |
+| **JavaScript, TypeScript** | [`@seatlayer/js`](https://www.npmjs.com/package/@seatlayer/js) | [JavaScript seat map SDK](https://docs.seatlayer.io/buyer-sdk/install/) |
+| **React, Vue, Angular** | [`seatlayer-sdk`](https://github.com/seatlayer/seatlayer-sdk) | [React](https://docs.seatlayer.io/buyer-sdk/react/) · [Vue](https://docs.seatlayer.io/buyer-sdk/vue/) · [Angular](https://docs.seatlayer.io/buyer-sdk/angular/) |
+| **iOS**: Swift, SwiftUI | [`seatlayer-ios`](https://github.com/seatlayer/seatlayer-ios) | [iOS seat map SDK](https://docs.seatlayer.io/buyer-sdk/ios/) |
+| **Android**: Kotlin, Compose | [`seatlayer-android`](https://github.com/seatlayer/seatlayer-android) | [Android seat map SDK](https://docs.seatlayer.io/buyer-sdk/android/) |
+| **Flutter** | [`seatlayer-flutter`](https://github.com/seatlayer/seatlayer-flutter) | [Flutter seat picker](https://docs.seatlayer.io/buyer-sdk/flutter/) |
+| **React Native**, Expo | [`seatlayer-react-native`](https://github.com/seatlayer/seatlayer-react-native) | [React Native seat map](https://docs.seatlayer.io/buyer-sdk/react-native/) |
+| **WordPress** | [`seatlayer-wordpress`](https://github.com/seatlayer/seatlayer-wordpress) | [WordPress seating chart plugin](https://docs.seatlayer.io/integrations/wordpress/) |
+| **Your server** | [Node.js](https://github.com/seatlayer/seatlayer-node) · [Python](https://github.com/seatlayer/seatlayer-python) · [PHP](https://github.com/seatlayer/seatlayer-php) · [Java](https://github.com/seatlayer/seatlayer-java) · [Go](https://github.com/seatlayer/seatlayer-go) · [Ruby](https://github.com/seatlayer/seatlayer-ruby) · [.NET](https://github.com/seatlayer/seatlayer-dotnet) | [Server SDKs](https://docs.seatlayer.io/server-sdk/) |
 
-Server SDKs: [Node.js](https://github.com/seatlayer/seatlayer-node) · [Python](https://github.com/seatlayer/seatlayer-python) ·
-[PHP](https://github.com/seatlayer/seatlayer-php) · [Java](https://github.com/seatlayer/seatlayer-java) ·
-[Go](https://github.com/seatlayer/seatlayer-go) · [Ruby](https://github.com/seatlayer/seatlayer-ruby) ·
-[.NET](https://github.com/seatlayer/seatlayer-dotnet). Season tickets are in the web and server SDKs.
+Start from an example: [React](https://github.com/seatlayer/seatlayer-react-example) ·
+[Next.js](https://github.com/seatlayer/seatlayer-nextjs-example) ·
+[AI toolkit for coding agents](https://github.com/seatlayer/seatlayer-ai-toolkit) ·
+[moving from seats.io](https://docs.seatlayer.io/integrations/migrate-from-seatsio/)
 
-Start: [quick start](https://docs.seatlayer.io/start/quickstart/) · examples for [React](https://github.com/seatlayer/seatlayer-react-example)
-and [Next.js](https://github.com/seatlayer/seatlayer-nextjs-example) · [AI toolkit for coding agents](https://github.com/seatlayer/seatlayer-ai-toolkit)
-· [moving from seats.io](https://docs.seatlayer.io/integrations/migrate-from-seatsio/)
+## Tested at stadium scale
 
-## Pricing
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top"><h3>200,000</h3>seats on one chart</td>
+    <td width="25%" align="center" valign="top"><h3>1.95 s</h3>until that chart is ready, on desktop</td>
+    <td width="25%" align="center" valign="top"><h3>100,000</h3>buyers for one event, within 11 minutes</td>
+    <td width="25%" align="center" valign="top"><h3>0</h3>server errors in that benchmark</td>
+  </tr>
+</table>
 
-- **Hosted Ticketing:** $0.50 per ticket, your first 25 free.
-- **SDK and API:** 100 free sold seats every month, then 10 cents down to 5 cents a seat. No
-  subscription, and credits you buy never expire.
-
-## Proven at stadium scale
-
-200,000 seats on one chart, ready in 1.95 s on desktop. For stadium-size on-sales, SeatLayer Enterprise adds a virtual waiting room inside your own page. In a full-scale benchmark on 15 December 2026, 100,000 buyers arrived for one 36,000-seat event within 11 minutes, with zero server errors. Method and run files:
-[seatlayer-performance](https://github.com/seatlayer/seatlayer-performance) ·
-[open the 200,000-seat stadium](https://app.seatlayer.io/demo/play/century-stadium-200k)
+Charts measured on 15 September 2026. The buyers arrived for one 36,000-seat event in a full-scale benchmark
+of the SeatLayer Enterprise waiting room on 15 December 2026.
+[Method and run files](https://github.com/seatlayer/seatlayer-performance)
 
 ## Questions
 
-**What is SeatLayer?** Reserved-seat ticketing and seating software: hosted checkout, box office,
-door check-in and season tickets for organizers, and a seat map SDK and API for platforms, on the
-same charts, with 3D seat views. One chart drives a 2D map benchmarked at 200,000 seats and, for venues up to 60,000 seats,
-the 3D venue and the view from each seat.
+<details>
+<summary><b>Is 3D extra?</b></summary>
+<br>
 
-**What does it cost?** $0.50 per hosted ticket with the first 25 free, or on the SDK 100 free sold
-seats a month, then 10 cents down to 5 cents a seat. No subscription.
+No. Your chart comes in 3D, with the view from each seat, on every plan and with no modelling step.
+[3D seat map](https://seatlayer.io/3d-seat-map/)
+</details>
 
-**Which platforms does the SDK support?** Web (JavaScript, React, Vue, Angular), iOS, Android,
-Flutter and React Native, with server SDKs for Node.js, Python, PHP, Java, Go, Ruby and .NET.
-Every platform opens the same charts, and season tickets are in the web and server SDKs.
+<details>
+<summary><b>How do I draw my venue?</b></summary>
+<br>
 
-**Is 3D extra?** No. Charts open in 3D with the view from each seat on every plan, for venues up to 60,000 seats.
+Draw it in the Designer, start from one of 64 templates, or describe it to an AI agent through SeatLayer MCP
+and publish it yourself. [Venue Designer](https://seatlayer.io/venue-designer/)
+</details>
 
-**Can I move from seats.io?** Yes. Rebuild each chart in the Designer from your floor plan, a
-template or a file; the migration guide maps seats.io events, categories, holds, channels, seasons
-and webhooks to SeatLayer.
+<details>
+<summary><b>How do tickets get checked at the door?</b></summary>
+<br>
+
+With the SeatLayer app for [iPhone](https://apps.apple.com/us/app/seatlayer/id6816299225) and
+[Android](https://play.google.com/store/apps/details?id=io.seatlayer.organizer), or in any phone browser.
+</details>
+
+<details>
+<summary><b>Can I move from seats.io?</b></summary>
+<br>
+
+Yes. Rebuild each chart in the Designer from your floor plan, a template or a file. The
+[migration guide](https://docs.seatlayer.io/integrations/migrate-from-seatsio/) maps seats.io events,
+categories, holds, channels, seasons and webhooks to SeatLayer.
+</details>
+
+<br>
+
+<p align="center">
+  Something else? <a href="mailto:hello@seatlayer.io">hello@seatlayer.io</a>
+</p>
