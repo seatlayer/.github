@@ -96,13 +96,13 @@ Start from an example: [React](https://github.com/seatlayer/seatlayer-react-exam
 <table>
   <tr>
     <td width="25%" align="center" valign="top"><h3>200,000</h3>seats on one chart</td>
-    <td width="25%" align="center" valign="top"><h3>1.95 s</h3>until that chart is ready, on desktop</td>
+    <td width="25%" align="center" valign="top"><h3>0.53 s</h3>until that chart is ready, on desktop</td>
     <td width="25%" align="center" valign="top"><h3>100,000</h3>buyers for one event, within 11 minutes</td>
     <td width="25%" align="center" valign="top"><h3>0</h3>server errors in that benchmark</td>
   </tr>
 </table>
 
-Charts measured on 15 September 2026. The buyers arrived for one 36,000-seat event in a full-scale benchmark
+Charts measured on 28 December 2026. The buyers arrived for one 36,000-seat event in a full-scale benchmark
 of the SeatLayer Enterprise waiting room on 15 December 2026.
 [Method and run files](https://github.com/seatlayer/seatlayer-performance)
 
